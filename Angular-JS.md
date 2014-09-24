@@ -4,3 +4,6 @@
 
 # Beginner Tutorials
 * [Introduction to AngularJS in 50 Examples - Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be)
+
+# Resources
+* [AngularJS Style Guide](https://github.com/johnpapa/angularjs-styleguide)
