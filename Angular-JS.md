@@ -9,5 +9,6 @@
 # Documentation
 * [ng-app](https://docs.angularjs.org/#!/api/ng/directive/ngApp)
 
-# Resources
-* [AngularJS Style Guide](https://github.com/johnpapa/angularjs-styleguide)
+# Style Guides
+* [AngularJS Style Guide by John Papa](https://github.com/johnpapa/angularjs-styleguide)
+* [AngularJS Style Guide by Todd Moto](https://github.com/toddmotto/angularjs-styleguide)
