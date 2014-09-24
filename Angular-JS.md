@@ -3,7 +3,7 @@
 * [AngularJS Wiki Page](http://en.wikipedia.org/wiki/AngularJS)
 
 # Beginner Tutorials
-* [Introduction to AngularJS in 50 Examples - Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be)
+* Introduction to AngularJS in 50 Examples: [Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be) | [Part II.](https://www.youtube.com/watch?v=6J08m1H2BME)
 * [Official AngularJS Tutorial](https://docs.angularjs.org/#!/tutorial)
 
 # Documentation
