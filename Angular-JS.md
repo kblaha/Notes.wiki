@@ -20,3 +20,4 @@
 
 # Stack Overflow
 * ["How do I 'think in AngularJS' if I have a jQuery background?](http://stackoverflow.com/questions/14994391/how-do-i-think-in-angularjs-if-i-have-a-jquery-background)
+* ["Why use AngularJS instead of jQuery?"](http://stackoverflow.com/questions/18414012/why-use-angularjs-instead-of-jquery)
