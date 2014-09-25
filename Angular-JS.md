@@ -14,3 +14,4 @@
 * [AngularJS Style Guide by John Papa](https://github.com/johnpapa/angularjs-styleguide)
 * [AngularJS Style Guide by Todd Moto](https://github.com/toddmotto/angularjs-styleguide)
 * [AngularJS Modules](http://codingsmackdown.tv/blog/2013/04/19/angularjs-modules-for-great-justice/)
+* [Building Large Apps with AngularJS](http://tech.pro/tutorial/1699/building-large-apps-with-angularjs)
