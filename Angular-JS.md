@@ -5,6 +5,7 @@
 # Beginner Tutorials
 * Introduction to AngularJS in 50 Examples: [Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be) | [Part II.](https://www.youtube.com/watch?v=6J08m1H2BME)
 * [Official AngularJS Tutorial](https://docs.angularjs.org/#!/tutorial)
+* [Learn Angular By Building Gmail Clone](http://www.thinkful.com/learn/angularjs-tutorial-build-a-gmail-clone/#/)
 
 # Documentation
 * [ng-app](https://docs.angularjs.org/#!/api/ng/directive/ngApp)
