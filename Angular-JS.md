@@ -8,6 +8,7 @@
 * [Learn Angular By Building Gmail Clone](http://www.thinkful.com/learn/angularjs-tutorial-build-a-gmail-clone/#/)
 * [Ultimate Guide to Learning AngularJS in One Day](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
 * [Learn AngularJS With 5 Practical Examples](http://tutorialzine.com/2013/08/learn-angularjs-5-examples/)
+* [Egghead.io tutorials](https://egghead.io/)
 
 # Documentation
 * [ng-app](https://docs.angularjs.org/#!/api/ng/directive/ngApp)
