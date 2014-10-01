@@ -9,6 +9,7 @@
 * [Ultimate Guide to Learning AngularJS in One Day](http://toddmotto.com/ultimate-guide-to-learning-angular-js-in-one-day/)
 * [Learn AngularJS With 5 Practical Examples](http://tutorialzine.com/2013/08/learn-angularjs-5-examples/)
 * [Egghead.io tutorials](https://egghead.io/)
+** [Getting Started: AngularJS App from Scratch](https://egghead.io/series/angularjs-app-from-scratch-getting-started)
 
 # Documentation
 * [ng-app](https://docs.angularjs.org/#!/api/ng/directive/ngApp)
