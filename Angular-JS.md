@@ -3,7 +3,9 @@
 * [AngularJS Wiki Page](http://en.wikipedia.org/wiki/AngularJS)
 
 # Beginner Tutorials
-* Introduction to AngularJS in 50 Examples: [Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be) | [Part II.](https://www.youtube.com/watch?v=6J08m1H2BME)
+* [Introduction to AngularJS in 50 Examples](https://github.com/curran/screencasts/tree/gh-pages/introToAngular)  
+ * [Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be)
+ * [Part II.](https://www.youtube.com/watch?v=6J08m1H2BME)
 * [Official AngularJS Tutorial](https://docs.angularjs.org/#!/tutorial)
 * [AngularJS Tutorial: A Comprehensive 10,000 Word Guide](http://www.airpair.com/angularjs)
 * [Learn Angular By Building Gmail Clone](http://www.thinkful.com/learn/angularjs-tutorial-build-a-gmail-clone/#/)
