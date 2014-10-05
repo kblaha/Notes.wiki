@@ -23,6 +23,7 @@
  * [ngShow](https://docs.angularjs.org/#!/api/ng/directive/ngShow)
  * [ngHide](https://docs.angularjs.org/#!/api/ng/directive/ngHide)
  * [ngClick](https://docs.angularjs.org/#!/api/ng/directive/ngClick)
+
 # Style Guides
 * [AngularJS Style Guide by John Papa](https://github.com/johnpapa/angularjs-styleguide)
 * [AngularJS Style Guide by Todd Moto](https://github.com/toddmotto/angularjs-styleguide)
