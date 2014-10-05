@@ -7,6 +7,7 @@
  * [Part I.](https://www.youtube.com/watch?v=TRrL5j3MIvo&feature=youtu.be)
  * [Part II.](https://www.youtube.com/watch?v=6J08m1H2BME)
 * [A Conceptual Introduction to AngularJS](http://paislee.io/a-conceptual-introduction-to-angularjs/)
+* [Learning AngularJS](http://conceptf1.blogspot.com/2014/04/learning-angularjs-part1.html)
 * [Official AngularJS Tutorial](https://docs.angularjs.org/#!/tutorial)
 * [AngularJS Tutorial: A Comprehensive 10,000 Word Guide](http://www.airpair.com/angularjs)
 * [Learn Angular By Building Gmail Clone](http://www.thinkful.com/learn/angularjs-tutorial-build-a-gmail-clone/#/)
@@ -16,8 +17,12 @@
   * [Getting Started: AngularJS App from Scratch](https://egghead.io/series/angularjs-app-from-scratch-getting-started)
 
 # Documentation
-* [ng-app](https://docs.angularjs.org/#!/api/ng/directive/ngApp)
-
+* [Angular directives](https://docs.angularjs.org/#!/api/ng/directive)
+ * [ngApp](https://docs.angularjs.org/#!/api/ng/directive/ngApp)
+ * [ngModel](https://docs.angularjs.org/#!/api/ng/directive/ngModel)
+ * [ngShow](https://docs.angularjs.org/#!/api/ng/directive/ngShow)
+ * [ngHide](https://docs.angularjs.org/#!/api/ng/directive/ngHide)
+ * [ngClick](https://docs.angularjs.org/#!/api/ng/directive/ngClick)
 # Style Guides
 * [AngularJS Style Guide by John Papa](https://github.com/johnpapa/angularjs-styleguide)
 * [AngularJS Style Guide by Todd Moto](https://github.com/toddmotto/angularjs-styleguide)
