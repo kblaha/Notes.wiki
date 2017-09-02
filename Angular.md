@@ -5,7 +5,7 @@
 * [Angular on Wikipedia](https://en.wikipedia.org/wiki/Angular_(application_platform) )
 * [Awesome Angular List](https://github.com/AngularClass/awesome-angular)
 * [Stackoverflow](https://stackoverflow.com/tags/angular)
-* [Reddit](https://www.reddit.com/r/angular/) and (https://www.reddit.com/r/Angular2/)
+* [Reddit: Angular](https://www.reddit.com/r/angular/) and [Reddit: Angular2](https://www.reddit.com/r/Angular2/)
 
 ## Pluralsight
 
