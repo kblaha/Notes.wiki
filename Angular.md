@@ -2,8 +2,8 @@
 
 ## General
 [Official Site](https://angular.io)
-[Angular on Wikipedia)(https://en.wikipedia.org/wiki/Angular_(application_platform) )
-[Awesome Angular List)(https://github.com/AngularClass/awesome-angular)
+[Angular on Wikipedia](https://en.wikipedia.org/wiki/Angular_(application_platform) )
+[Awesome Angular List](https://github.com/AngularClass/awesome-angular)
 
 ## Pluralsight
 
